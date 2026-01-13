@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Avalanche dApp Basic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>❄️ Avalanche dApp</h1>
+      <p class="subtitle">Connect Wallet (Core Wallet)</p>
+
+      <button id="connectBtn">Connect Wallet</button>
+
+      <div class="card">
+        <p><strong>Status:</strong> <span id="status">Not Connected</span></p>
+
+        <p><strong>Wallet Address:</strong></p>
+        <p id="address">-</p>
+
+        <p><strong>Network:</strong> <span id="network">-</span></p>
+        <p><strong>Balance:</strong> <span id="balance">-</span> AVAX</p>
+      </div>
+    </div>
+
+    <!-- ethers -->
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
